@@ -1,0 +1,203 @@
+/* ------- New Brighter, Attractive Theme ------- */
+
+:root {
+  --bg: #1e1e2e;
+  --card: #2a2a3c;
+  --accent: #ff6b6b;
+  --accent-dark: #ff4757;
+  --glass: rgba(255,255,255,0.07);
+  --text: #ffffff;
+  --muted: #cfcfcf;
+  --success: #4ade80;
+}
+
+* { box-sizing: border-box; }
+html, body {
+  height: 100%;
+  margin: 0;
+  background: #1b1b29;
+  color: var(--text);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Main App Container */
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+/* Card */
+.card {
+  width: 100%;
+  max-width: 850px;
+  background: var(--card);
+  padding: 1.6rem;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.logo {
+  width: 55px;
+  height: 55px;
+  background: var(--accent);
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.title {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* Input + Button */
+.input-wrap {
+  display: flex;
+  gap: 0.6rem;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 0.85rem;
+  border-radius: 12px;
+  outline: none;
+  border: none;
+  background: var(--glass);
+  color: white;
+  font-size: 1rem;
+}
+
+.btn {
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--accent-dark);
+}
+
+/* Filter Buttons */
+.toolbar {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.chip {
+  padding: 0.5rem 0.9rem;
+  background: #3a3a4a;
+  border-radius: 20px;
+  cursor: pointer;
+  color: white;
+  font-size: 0.85rem;
+}
+
+.chip.active {
+  background: var(--accent);
+}
+
+/* Todo List */
+.list {
+  display: grid;
+  gap: 0.7rem;
+  margin-top: 1.2rem;
+}
+
+.todo {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.85rem;
+  background: #3b3b4f;
+  border-radius: 12px;
+  align-items: center;
+}
+
+.check {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: transparent;
+  border: 2px solid var(--muted);
+  color: white;
+  cursor: pointer;
+}
+
+.check.done {
+  background: var(--success);
+  border: none;
+}
+
+.task {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.meta {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.actions button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: white;
+  font-size: 1.1rem;
+}
+
+/* Empty State */
+.empty {
+  margin-top: 1rem;
+  background: #2f2f42;
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* Footer */
+footer {
+  margin-top: 1.2rem;
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+  }
+  .input-wrap {
+    flex-direction: column;
+  }
+}

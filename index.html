@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Todo App</title>
+
+  <!-- link to CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="app">
+    <div class="card">
+      <div class="header">
+        <div class="brand">
+          <div class="logo">TD</div>
+          <div>
+            <div class="title">Todo List</div>
+            <div class="subtitle">Simple, fast & responsive to-dos — localStorage powered</div>
+          </div>
+        </div>
+
+        <div class="controls" role="region" aria-label="Add task">
+          <div class="input-wrap">
+            <input id="taskInput" type="text" placeholder="Add a new task... (press Enter)" aria-label="New task">
+            <button id="addBtn" class="btn btn-primary">Add</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div id="filterAll" class="chip active">All</div>
+        <div id="filterActive" class="chip">Active</div>
+        <div id="filterCompleted" class="chip">Completed</div>
+        <div style="flex:1"></div>
+        <button id="clearCompleted" class="btn btn-ghost small">Clear Completed</button>
+      </div>
+
+      <div id="list" class="list" aria-live="polite"></div>
+
+      <div id="empty" class="empty" style="display:none;margin-top:1rem">
+        <strong>Nice & tidy.</strong>
+        <div>Add tasks using the box above — they’ll be saved in your browser.</div>
+      </div>
+
+      <footer>
+        <div id="count">0 tasks</div>
+        <div>Make Every Day Count 🌟</div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- link to JS -->
+  <script src="script.js"></script>
+</body>
+
+</html>
